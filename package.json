@@ -1,0 +1,16 @@
+{
+  "name": "unisched",
+  "version": "1.0.0",
+  "description": "Smart University Office Appointment System",
+  "scripts": {
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "build": "cd client && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
