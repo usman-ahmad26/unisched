@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UniSched — Smart University Office Appointment System
 
 > **CSC-328 Software Engineering · Beaconhouse National University, Lahore**
@@ -410,3 +411,7 @@ The MERN-based architecture provides a strong foundation for both semester submi
 > **Course:** CSC-328 Software Engineering · **Instructor:** Huda Sarfraz  
 > **Institution:** Beaconhouse National University, Lahore · **Semester:** Spring 2026  
 > **Tools used:** React, Node.js, MongoDB, ChatGPT (feature enlisting), Claude (development)
+=======
+# unisched
+Queue based appointment booking system , which prioritizes students who are: in their final year, on scholarship deadlines, or probation. Integrates Nodemailers API to send automated reminders to both student and staff on confirmation or cancellation of their bookings. Integrates Thunderclient for user authentication and registration.
+>>>>>>> 94d67a863198b9ec6e4499bc816dd8dae5d47600
